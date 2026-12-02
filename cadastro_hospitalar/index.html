@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadastro Hospitalar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Cadastro de Paciente</h1>
+  <p>Hospital Vida e Saúde — preencha todos os campos obrigatórios (*)</p>
+</header>
+
+<main>
+  <form id="formulario-hospital" novalidate>
+
+    <fieldset>
+      <legend>Dados pessoais do paciente</legend>
+      <div class="grade">
+        <label>Nome completo *
+          <input type="text" name="nome" required>
+        </label>
+        <label>Data de nascimento *
+          <input type="date" name="dataNascimento" required>
+        </label>
+        <label>CPF *
+          <input type="text" name="cpf" maxlength="14" placeholder="000.000.000-00" required>
+        </label>
+        <label>RG
+          <input type="text" name="rg">
+        </label>
+        <label>Cartão SUS
+          <input type="text" name="cartaoSus">
+        </label>
+        <label>Naturalidade
+          <input type="text" name="naturalidade">
+        </label>
+        <label>Estado civil
+          <select name="estadoCivil">
+            <option value="">Selecione</option>
+            <option>Solteiro(a)</option>
+            <option>Casado(a)</option>
+            <option>Divorciado(a)</option>
+            <option>Viúvo(a)</option>
+            <option>União estável</option>
+          </select>
+        </label>
+        <label>Profissão
+          <input type="text" name="profissao">
+        </label>
+      </div>
+      <p class="titulo-campo">Sexo *</p>
+      <div class="linha-opcoes">
+        <label><input type="radio" name="sexo" value="Feminino"> Feminino</label>
+        <label><input type="radio" name="sexo" value="Masculino"> Masculino</label>
+        <label><input type="radio" name="sexo" value="Outro"> Outro</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Filiação</legend>
+      <div class="grade">
+        <label>Nome da mãe *
+          <input type="text" name="nomeMae" required>
+        </label>
+        <label>Nome do pai
+          <input type="text" name="nomePai">
+        </label>
+        <label>Nome do responsável legal (se menor de idade)
+          <input type="text" name="responsavel">
+        </label>
+        <label>Telefone do responsável
+          <input type="tel" name="telefoneResponsavel">
+        </label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Endereço e contato</legend>
+      <div class="grade">
+        <label>CEP
+          <input type="text" name="cep" maxlength="9" placeholder="00000-000">
+        </label>
+        <label>Rua e número *
+          <input type="text" name="rua" required>
+        </label>
+        <label>Bairro
+          <input type="text" name="bairro">
+        </label>
+        <label>Cidade *
+          <input type="text" name="cidade" required>
+        </label>
+        <label>Telefone *
+          <input type="tel" name="telefone" required>
+        </label>
+        <label>E-mail
+          <input type="email" name="email">
+        </label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Informações de saúde</legend>
+      <div class="grade">
+        <label>Tipo sanguíneo
+          <select name="tipoSanguineo">
+            <option value="">Não sei</option>
+            <option>A+</option><option>A-</option>
+            <option>B+</option><option>B-</option>
+            <option>AB+</option><option>AB-</option>
+            <option>O+</option><option>O-</option>
+          </select>
+        </label>
+        <label>Peso (kg)
+          <input type="number" name="peso" min="0" step="0.1">
+        </label>
+        <label>Altura (cm)
+          <input type="number" name="altura" min="0">
+        </label>
+        <label>Convênio médico
+          <input type="text" name="convenio" placeholder="Deixe em branco se for SUS">
+        </label>
+      </div>
+      <label>Alergias conhecidas
+        <textarea name="alergias" rows="2"></textarea>
+      </label>
+      <label>Doenças pré-existentes
+        <textarea name="doencas" rows="2"></textarea>
+      </label>
+      <label>Medicamentos em uso
+        <textarea name="medicamentos" rows="2"></textarea>
+      </label>
+      <p class="titulo-campo">Hábitos</p>
+      <div class="linha-opcoes">
+        <label><input type="checkbox" name="habitos" value="Fumante"> Fumante</label>
+        <label><input type="checkbox" name="habitos" value="Consome álcool"> Consome álcool</label>
+        <label><input type="checkbox" name="habitos" value="Pratica exercícios"> Pratica exercícios</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Contato de emergência</legend>
+      <div class="grade">
+        <label>Nome *
+          <input type="text" name="emergenciaNome" required>
+        </label>
+        <label>Parentesco
+          <input type="text" name="emergenciaParentesco">
+        </label>
+        <label>Telefone *
+          <input type="tel" name="emergenciaTelefone" required>
+        </label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Atendimento</legend>
+      <div class="grade">
+        <label>Motivo da consulta *
+          <input type="text" name="motivo" required>
+        </label>
+        <label>Tipo de atendimento
+          <select name="tipoAtendimento">
+            <option>Consulta</option>
+            <option>Urgência / Emergência</option>
+            <option>Internação</option>
+            <option>Exame</option>
+            <option>Cirurgia</option>
+          </select>
+        </label>
+        <label>Especialidade
+          <select name="especialidade">
+            <option>Clínica geral</option>
+            <option>Cardiologia</option>
+            <option>Pediatria</option>
+            <option>Ortopedia</option>
+            <option>Ginecologia</option>
+            <option>Neurologia</option>
+          </select>
+        </label>
+      </div>
+      <label>Observações
+        <textarea name="observacoes" rows="3"></textarea>
+      </label>
+      <label class="linha-opcoes">
+        <input type="checkbox" name="termo" id="termo">
+        Declaro que as informações acima são verdadeiras e autorizo o uso dos dados para atendimento. *
+      </label>
+    </fieldset>
+
+    <p id="mensagem-erro" role="alert"></p>
+
+    <div class="botoes">
+      <button type="submit" class="primario">Cadastrar paciente</button>
+      <button type="reset" class="secundario" id="botao-limpar">Limpar</button>
+    </div>
+  </form>
+
+  <section id="resultado" aria-live="polite">
+    <h2>Paciente cadastrado</h2>
+    <p id="resumo"></p>
+    <p><strong>Objeto criado (veja também o console do navegador):</strong></p>
+    <pre id="saida-objeto"></pre>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

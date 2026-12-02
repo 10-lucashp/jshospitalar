@@ -1,0 +1,59 @@
+  :root {
+    --fundo: #eef4f3;
+    --papel: #ffffff;
+    --texto: #1c2b2a;
+    --suave: #5d6f6d;
+    --linha: #cddad8;
+    --verde: #0f766e;
+    --verde-escuro: #0a4f4a;
+    --erro: #b3261e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.5;
+  }
+  header {
+    background: var(--verde-escuro);
+    color: #fff;
+    padding: 28px 20px;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 4px; font-size: 1.7rem; }
+  header p { margin: 0; opacity: .85; }
+  main { max-width: 860px; margin: 24px auto; padding: 0 16px 48px; }
+  fieldset {
+    background: var(--papel);
+    border: 1px solid var(--linha);
+    border-left: 5px solid var(--verde);
+    border-radius: 6px;
+    margin: 0 0 20px;
+    padding: 18px 20px 8px;
+  }
+  legend { font-weight: 700; color: var(--verde-escuro); padding: 0 8px; font-size: 1.05rem; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0 16px; }
+  label { display: block; font-size: .9rem; font-weight: 600; margin: 0 0 14px; }
+  input, select, textarea {
+    display: block; width: 100%; margin-top: 4px; padding: 9px 10px;
+    font: inherit; border: 1px solid var(--linha); border-radius: 4px; background: #fbfdfd;
+  }
+  input:focus, select:focus, textarea:focus { outline: 3px solid #9bd3cd; border-color: var(--verde); }
+  .linha-opcoes { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 4px 0 14px; font-weight: 400; }
+  .linha-opcoes label { display: inline-flex; align-items: center; gap: 6px; margin: 0; font-weight: 400; }
+  .linha-opcoes input { width: auto; margin: 0; }
+  .titulo-campo { font-size: .9rem; font-weight: 600; margin: 0; }
+  .botoes { display: flex; gap: 12px; flex-wrap: wrap; }
+  button {
+    font: inherit; font-weight: 600; padding: 11px 24px; border-radius: 4px;
+    border: 1px solid var(--verde); cursor: pointer;
+  }
+  .primario { background: var(--verde); color: #fff; }
+  .primario:hover { background: var(--verde-escuro); }
+  .secundario { background: #fff; color: var(--verde); }
+  #mensagem-erro { color: var(--erro); font-weight: 600; margin: 0 0 14px; }
+  #resultado { display: none; background: var(--papel); border: 1px solid var(--linha); border-radius: 6px; padding: 18px 20px; margin-top: 24px; }
+  #resultado h2 { margin-top: 0; color: var(--verde-escuro); }
+  pre { background: #12201f; color: #d5efeb; padding: 14px; border-radius: 6px; overflow-x: auto; font-size: .85rem; }
